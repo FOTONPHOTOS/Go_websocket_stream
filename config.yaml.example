@@ -1,0 +1,30 @@
+exchanges:
+  binance:
+    enabled: true
+    symbols: ["BTCUSDT", "ETHUSDT", "SOLUSDT"]
+    websocket_url: "wss://stream.binance.com:9443/ws/"
+  
+  okx:
+    enabled: true
+    symbols: ["BTC-USDT", "ETH-USDT", "SOL-USDT"]
+    websocket_url: "wss://ws.okx.com:8443/ws/v5/public"
+
+redis:
+  host: "localhost"
+  port: 6379
+  db: 0
+  password: ""
+
+analytics:
+  enable_orderbook: true
+  enable_trades: true
+  enable_candles: true
+  timeframes: ["1m", "5m", "15m", "1h"]
+  
+logging:
+  level: "info"
+  file: "logs/websocket_engine.log"
+  
+server:
+  port: 8080
+  host: "localhost"
